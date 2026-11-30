@@ -3,7 +3,7 @@ import type { Deadline, Session } from '@/lib/types'
 // Finals push: Nov 30 – Dec 14, 2026 (built around the class/work calendar)
 export const SEED_SESSIONS: Session[] = [
   {
-    "id": "f1",
+    "id": "g1",
     "date": "2026-11-30",
     "start": "11:10",
     "end": "11:50",
@@ -12,27 +12,26 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f2",
+    "id": "g2",
     "date": "2026-11-30",
     "start": "14:00",
     "end": "14:40",
-    "task": "Ch 5.1 CFGs + derivations: Neso at 1.5x, then write grammars for aⁿbⁿ, palindromes, balanced parens",
-    "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+context+free+grammar",
+    "task": "HW 5: read every problem, map each to a chapter, watch the Neso video for the first topic",
+    "category": "HW 5",
+    "link": "https://www.youtube.com/results?search_query=neso+academy+turing+machine",
     "done": false
   },
   {
-    "id": "f3",
+    "id": "g3",
     "date": "2026-11-30",
     "start": "15:00",
     "end": "15:40",
-    "task": "Ch 5.2–5.4 parse trees + ambiguity: show a grammar is ambiguous, then fix it",
-    "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+ambiguous+grammar",
+    "task": "HW 5: solve problems 1–2",
+    "category": "HW 5",
     "done": false
   },
   {
-    "id": "f4",
+    "id": "g4",
     "date": "2026-11-30",
     "start": "19:30",
     "end": "20:10",
@@ -41,137 +40,133 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f5",
+    "id": "g5",
     "date": "2026-11-30",
     "start": "20:30",
     "end": "21:10",
-    "task": "Send Claude your SE Exam 3 slides/topics → get the study guide, first read-through",
+    "task": "SE: send Claude your Exam 3 slides → get the study guide, start the cheat sheet",
     "category": "SE",
     "done": false
   },
   {
-    "id": "f6",
+    "id": "g6",
     "date": "2026-11-30",
     "start": "21:30",
     "end": "22:10",
-    "task": "OS Project 3: read the spec + HW 6, sketch the code structure",
-    "category": "OS",
+    "task": "HW 5: next problem",
+    "category": "HW 5",
     "done": false
   },
   {
-    "id": "f7",
+    "id": "g7",
     "date": "2026-12-01",
     "start": "08:00",
     "end": "08:40",
-    "task": "SE study guide: section 1, then close notes and recall",
+    "task": "SE: copy the study guide onto your cheat sheet, part 1",
     "category": "SE",
     "done": false
   },
   {
-    "id": "f8",
+    "id": "g8",
     "date": "2026-12-01",
     "start": "09:00",
     "end": "09:40",
-    "task": "SE study guide: section 2 + recall",
+    "task": "SE: finish the cheat sheet ✅",
     "category": "SE",
     "done": false
   },
   {
-    "id": "f9",
+    "id": "g9",
     "date": "2026-12-01",
     "start": "14:00",
     "end": "14:40",
-    "task": "Ch 5 problems from HW: grammar design + leftmost/rightmost derivations",
-    "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+derivation+tree",
+    "task": "HW 5: next problem (learn the topic first if needed)",
+    "category": "HW 5",
     "done": false
   },
   {
-    "id": "f10",
+    "id": "g10",
     "date": "2026-12-01",
     "start": "15:00",
     "end": "15:40",
-    "task": "Ch 6.1–6.2 PDA definition, IDs, final-state vs empty-stack acceptance",
-    "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+pushdown+automata",
+    "task": "HW 5: next problem",
+    "category": "HW 5",
     "done": false
   },
   {
-    "id": "f11",
+    "id": "g11",
     "date": "2026-12-01",
     "start": "16:00",
     "end": "16:40",
-    "task": "OS Project 3: start coding the core structure",
+    "task": "OS Project 3: read the spec + HW 6, start the core structure",
     "category": "OS",
     "done": false
   },
   {
-    "id": "f12",
+    "id": "g12",
     "date": "2026-12-01",
     "start": "19:30",
     "end": "20:10",
-    "task": "SE study guide: rest of the sections + recall",
-    "category": "SE",
+    "task": "HW 5: next problem",
+    "category": "HW 5",
     "done": false
   },
   {
-    "id": "f13",
+    "id": "g13",
     "date": "2026-12-01",
     "start": "20:30",
     "end": "21:10",
-    "task": "Build 3 PDAs for HW-style languages",
-    "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+pushdown+automata+example",
+    "task": "HW 5: remaining problems, flag any you're stuck on and send them to Claude",
+    "category": "HW 5",
     "done": false
   },
   {
-    "id": "f14",
+    "id": "g14",
     "date": "2026-12-01",
     "start": "21:30",
     "end": "22:10",
-    "task": "SE: practice questions on your weakest topics",
-    "category": "SE",
+    "task": "OBHR project: read the requirements, outline what's left",
+    "category": "OBHR",
     "done": false
   },
   {
-    "id": "f15",
+    "id": "g15",
     "date": "2026-12-02",
     "start": "08:00",
     "end": "08:40",
-    "task": "SE: flashcards on definitions + diagrams",
+    "task": "SE: read through the cheat sheet once",
     "category": "SE",
     "done": false
   },
   {
-    "id": "f16",
+    "id": "g16",
     "date": "2026-12-02",
     "start": "10:00",
     "end": "10:40",
-    "task": "SE: practice exam questions, timed",
-    "category": "SE",
+    "task": "HW 5: finish the last problems",
+    "category": "HW 5",
     "done": false
   },
   {
-    "id": "f17",
+    "id": "g17",
     "date": "2026-12-02",
     "start": "11:00",
     "end": "11:40",
-    "task": "SE: fix weak spots from the practice set",
-    "category": "SE",
+    "task": "HW 5: clean write-up",
+    "category": "HW 5",
     "done": false
   },
   {
-    "id": "f18",
+    "id": "g18",
     "date": "2026-12-02",
     "start": "12:00",
     "end": "12:40",
-    "task": "Ch 6.3 CFG ↔ PDA equivalence: convert 1 grammar into a PDA",
-    "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+cfg+to+pda+conversion",
+    "task": "HW 5: double-check + SUBMIT before class (due tonight) ✅",
+    "category": "HW 5",
     "done": false
   },
   {
-    "id": "f19",
+    "id": "g19",
     "date": "2026-12-02",
     "start": "14:00",
     "end": "14:40",
@@ -180,53 +175,54 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f20",
+    "id": "g20",
     "date": "2026-12-02",
     "start": "15:00",
     "end": "15:40",
-    "task": "HW 5: read every problem, map each to a chapter, solve the easiest one",
-    "category": "HW 5",
+    "task": "OBHR project: work session",
+    "category": "OBHR",
     "done": false
   },
   {
-    "id": "f21",
+    "id": "g21",
     "date": "2026-12-02",
     "start": "19:30",
     "end": "20:10",
-    "task": "SE: final full review",
-    "category": "SE",
+    "task": "Ch 5.1 CFGs + derivations: write grammars for aⁿbⁿ, palindromes, balanced parens",
+    "category": "Automata",
+    "link": "https://www.youtube.com/results?search_query=neso+academy+context+free+grammar",
     "done": false
   },
   {
-    "id": "f22",
+    "id": "g22",
     "date": "2026-12-02",
     "start": "20:30",
     "end": "21:10",
-    "task": "Ch 7.1 Chomsky Normal Form: convert 2 grammars to CNF",
+    "task": "Ch 5.2–5.4 parse trees + ambiguity: show a grammar is ambiguous, then fix it",
     "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+chomsky+normal+form",
+    "link": "https://www.youtube.com/results?search_query=neso+academy+ambiguous+grammar",
     "done": false
   },
   {
-    "id": "f23",
+    "id": "g23",
     "date": "2026-12-02",
     "start": "21:30",
     "end": "22:00",
-    "task": "SE: light skim, then sleep early",
+    "task": "SE: skim the cheat sheet, then sleep early",
     "category": "SE",
     "done": false
   },
   {
-    "id": "f24",
+    "id": "g24",
     "date": "2026-12-03",
     "start": "08:00",
     "end": "08:40",
-    "task": "SE: last skim of the study guide (no new material)",
+    "task": "SE: last look at the cheat sheet",
     "category": "SE",
     "done": false
   },
   {
-    "id": "f25",
+    "id": "g25",
     "date": "2026-12-03",
     "start": "10:00",
     "end": "11:15",
@@ -235,27 +231,27 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f26",
+    "id": "g26",
     "date": "2026-12-03",
     "start": "14:00",
     "end": "14:40",
-    "task": "Ch 7.2 CFL pumping lemma: 2 proofs (e.g. aⁿbⁿcⁿ)",
+    "task": "Ch 6.1–6.2 PDA definition, IDs, final-state vs empty-stack acceptance",
     "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+pumping+lemma+context+free+languages",
+    "link": "https://www.youtube.com/results?search_query=neso+academy+pushdown+automata",
     "done": false
   },
   {
-    "id": "f27",
+    "id": "g27",
     "date": "2026-12-03",
     "start": "15:00",
     "end": "15:40",
-    "task": "Ch 7.3–7.4 CFL closure + CYK: run CYK on one string by hand",
+    "task": "Ch 6.3 CFG ↔ PDA: convert 1 grammar into a PDA + build 2 PDAs",
     "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+cyk+algorithm",
+    "link": "https://www.youtube.com/results?search_query=neso+academy+cfg+to+pda+conversion",
     "done": false
   },
   {
-    "id": "f28",
+    "id": "g28",
     "date": "2026-12-03",
     "start": "16:00",
     "end": "16:40",
@@ -264,7 +260,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f29",
+    "id": "g29",
     "date": "2026-12-03",
     "start": "22:00",
     "end": "22:15",
@@ -273,7 +269,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f30",
+    "id": "g30",
     "date": "2026-12-04",
     "start": "08:00",
     "end": "08:40",
@@ -282,45 +278,45 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f31",
+    "id": "g31",
     "date": "2026-12-04",
     "start": "10:00",
     "end": "10:40",
-    "task": "Ch 8.1–8.2 TM definition + IDs: build a TM for 0ⁿ1ⁿ",
+    "task": "Ch 7.1–7.2 CNF + CFL pumping lemma: convert 1 grammar, 1 proof",
     "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+turing+machine",
+    "link": "https://www.youtube.com/results?search_query=neso+academy+pumping+lemma+context+free+languages",
     "done": false
   },
   {
-    "id": "f32",
+    "id": "g32",
     "date": "2026-12-04",
     "start": "11:00",
     "end": "11:40",
-    "task": "Ch 8.3–8.4 TM techniques, multitape + nondeterministic TMs",
+    "task": "Ch 7.3–7.4 CFL closure + CYK: run CYK on one string by hand",
     "category": "Automata",
-    "link": "https://www.youtube.com/results?search_query=neso+academy+multitape+turing+machine",
+    "link": "https://www.youtube.com/results?search_query=neso+academy+cyk+algorithm",
     "done": false
   },
   {
-    "id": "f33",
+    "id": "g33",
     "date": "2026-12-04",
     "start": "12:00",
     "end": "12:40",
-    "task": "HW 5: solve 2 problems",
-    "category": "HW 5",
+    "task": "OBHR project: work session",
+    "category": "OBHR",
     "done": false
   },
   {
-    "id": "f34",
+    "id": "g34",
     "date": "2026-12-04",
     "start": "14:00",
     "end": "14:40",
-    "task": "HW 5: solve 2 more problems",
-    "category": "HW 5",
+    "task": "OBHR project: work session",
+    "category": "OBHR",
     "done": false
   },
   {
-    "id": "f35",
+    "id": "g35",
     "date": "2026-12-04",
     "start": "15:00",
     "end": "15:40",
@@ -329,7 +325,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f36",
+    "id": "g36",
     "date": "2026-12-04",
     "start": "16:00",
     "end": "16:40",
@@ -338,7 +334,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f37",
+    "id": "g37",
     "date": "2026-12-04",
     "start": "19:00",
     "end": "19:40",
@@ -347,45 +343,47 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f38",
+    "id": "g38",
     "date": "2026-12-04",
     "start": "20:00",
     "end": "20:40",
-    "task": "OBHR Ch 15: notes + key terms",
-    "category": "OBHR",
+    "task": "Ch 8.1–8.2 TM definition + IDs: build a TM for 0ⁿ1ⁿ",
+    "category": "Automata",
+    "link": "https://www.youtube.com/results?search_query=neso+academy+turing+machine",
     "done": false
   },
   {
-    "id": "f39",
+    "id": "g39",
     "date": "2026-12-05",
     "start": "09:00",
     "end": "09:40",
+    "task": "Ch 8.3–8.4 TM techniques, multitape + nondeterministic TMs",
+    "category": "Automata",
+    "link": "https://www.youtube.com/results?search_query=neso+academy+multitape+turing+machine",
+    "done": false
+  },
+  {
+    "id": "g40",
+    "date": "2026-12-05",
+    "start": "10:00",
+    "end": "10:40",
     "task": "Ch 9.1–9.2 diagonalization + universal language, why L_u is undecidable",
     "category": "Automata",
     "link": "https://www.youtube.com/results?search_query=neso+academy+undecidability+halting+problem",
     "done": false
   },
   {
-    "id": "f40",
+    "id": "g41",
     "date": "2026-12-05",
-    "start": "10:00",
-    "end": "10:40",
+    "start": "11:00",
+    "end": "11:40",
     "task": "Ch 9.3 reductions + Rice's theorem: 2 practice problems",
     "category": "Automata",
     "link": "https://www.youtube.com/results?search_query=rice%27s+theorem+undecidability",
     "done": false
   },
   {
-    "id": "f41",
-    "date": "2026-12-05",
-    "start": "11:00",
-    "end": "11:40",
-    "task": "HW 5: finish + clean write-up",
-    "category": "HW 5",
-    "done": false
-  },
-  {
-    "id": "f42",
+    "id": "g42",
     "date": "2026-12-05",
     "start": "13:00",
     "end": "13:40",
@@ -394,7 +392,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f43",
+    "id": "g43",
     "date": "2026-12-05",
     "start": "14:00",
     "end": "14:40",
@@ -403,7 +401,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f44",
+    "id": "g44",
     "date": "2026-12-05",
     "start": "15:00",
     "end": "15:40",
@@ -412,7 +410,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f45",
+    "id": "g45",
     "date": "2026-12-05",
     "start": "16:00",
     "end": "16:40",
@@ -421,25 +419,25 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f46",
+    "id": "g46",
     "date": "2026-12-05",
     "start": "19:00",
     "end": "19:40",
-    "task": "OBHR Ch 16: notes + key terms",
+    "task": "OBHR project: final pass + SUBMIT EARLY for +15 😤",
     "category": "OBHR",
     "done": false
   },
   {
-    "id": "f47",
+    "id": "g47",
     "date": "2026-12-06",
     "start": "10:00",
     "end": "10:40",
-    "task": "OBHR Ch 18: notes + key terms",
+    "task": "OBHR exam prep day 1: go through the study guide once (Ch 15–16)",
     "category": "OBHR",
     "done": false
   },
   {
-    "id": "f48",
+    "id": "g48",
     "date": "2026-12-06",
     "start": "11:00",
     "end": "11:40",
@@ -448,7 +446,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f49",
+    "id": "g49",
     "date": "2026-12-06",
     "start": "13:00",
     "end": "13:40",
@@ -457,7 +455,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f50",
+    "id": "g50",
     "date": "2026-12-06",
     "start": "14:00",
     "end": "14:40",
@@ -466,7 +464,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f51",
+    "id": "g51",
     "date": "2026-12-06",
     "start": "15:00",
     "end": "15:40",
@@ -475,7 +473,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f52",
+    "id": "g52",
     "date": "2026-12-06",
     "start": "16:00",
     "end": "16:40",
@@ -484,7 +482,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f53",
+    "id": "g53",
     "date": "2026-12-06",
     "start": "19:00",
     "end": "19:40",
@@ -493,7 +491,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f54",
+    "id": "g54",
     "date": "2026-12-06",
     "start": "20:00",
     "end": "20:40",
@@ -502,43 +500,43 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f55",
+    "id": "g55",
     "date": "2026-12-07",
     "start": "08:00",
     "end": "08:40",
-    "task": "OBHR: flashcards Ch 15",
+    "task": "OBHR exam prep day 2: study guide Ch 18",
     "category": "OBHR",
     "done": false
   },
   {
-    "id": "f56",
+    "id": "g56",
     "date": "2026-12-07",
     "start": "10:00",
     "end": "10:40",
-    "task": "OBHR: flashcards Ch 16",
-    "category": "OBHR",
-    "done": false
-  },
-  {
-    "id": "f57",
-    "date": "2026-12-07",
-    "start": "11:00",
-    "end": "11:40",
-    "task": "OBHR: flashcards Ch 18",
-    "category": "OBHR",
-    "done": false
-  },
-  {
-    "id": "f58",
-    "date": "2026-12-07",
-    "start": "12:00",
-    "end": "12:40",
     "task": "Automata: redo HW 5 problems cold",
     "category": "Automata",
     "done": false
   },
   {
-    "id": "f59",
+    "id": "g57",
+    "date": "2026-12-07",
+    "start": "11:00",
+    "end": "11:40",
+    "task": "Automata: starred Ch 6–7 textbook exercises, check against the book's solutions",
+    "category": "Automata",
+    "done": false
+  },
+  {
+    "id": "g58",
+    "date": "2026-12-07",
+    "start": "12:00",
+    "end": "12:40",
+    "task": "Automata: starred Ch 8–9 exercises",
+    "category": "Automata",
+    "done": false
+  },
+  {
+    "id": "g59",
     "date": "2026-12-07",
     "start": "14:00",
     "end": "14:40",
@@ -547,61 +545,61 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f60",
+    "id": "g60",
     "date": "2026-12-07",
     "start": "15:00",
     "end": "15:40",
-    "task": "Automata: starred Ch 6–7 textbook exercises, check against the book's solutions",
-    "category": "Automata",
-    "done": false
-  },
-  {
-    "id": "f61",
-    "date": "2026-12-07",
-    "start": "19:30",
-    "end": "20:10",
-    "task": "OBHR: TF/MC practice (exam is 20 TF + 25 MC, best 40 count)",
-    "category": "OBHR",
-    "done": false
-  },
-  {
-    "id": "f62",
-    "date": "2026-12-07",
-    "start": "20:30",
-    "end": "21:10",
-    "task": "Submit HW 5, OS Project 3 + OS HW 6 early, get them off Wednesday",
-    "category": "Admin",
-    "done": false
-  },
-  {
-    "id": "f63",
-    "date": "2026-12-07",
-    "start": "21:30",
-    "end": "22:10",
     "task": "Automata: weak spots from Sunday's mixed set",
     "category": "Automata",
     "done": false
   },
   {
-    "id": "f64",
+    "id": "g61",
+    "date": "2026-12-07",
+    "start": "19:30",
+    "end": "20:10",
+    "task": "OBHR: second skim of the full study guide",
+    "category": "OBHR",
+    "done": false
+  },
+  {
+    "id": "g62",
+    "date": "2026-12-07",
+    "start": "20:30",
+    "end": "21:10",
+    "task": "Submit OS Project 3 + OS HW 6 early, get them off Wednesday",
+    "category": "OS",
+    "done": false
+  },
+  {
+    "id": "g63",
+    "date": "2026-12-07",
+    "start": "21:30",
+    "end": "22:10",
+    "task": "Automata: PDA + TM construction drills",
+    "category": "Automata",
+    "done": false
+  },
+  {
+    "id": "g64",
     "date": "2026-12-08",
     "start": "08:00",
     "end": "08:40",
-    "task": "OBHR: full review of all 3 chapters",
+    "task": "OBHR: quick review of the study guide",
     "category": "OBHR",
     "done": false
   },
   {
-    "id": "f65",
+    "id": "g65",
     "date": "2026-12-08",
     "start": "09:00",
     "end": "09:40",
-    "task": "OBHR: practice questions + weak terms",
-    "category": "OBHR",
+    "task": "Automata: Ch 5–6 recap",
+    "category": "Automata",
     "done": false
   },
   {
-    "id": "f66",
+    "id": "g66",
     "date": "2026-12-08",
     "start": "11:30",
     "end": "12:40",
@@ -610,7 +608,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f67",
+    "id": "g67",
     "date": "2026-12-08",
     "start": "14:00",
     "end": "14:40",
@@ -619,7 +617,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f68",
+    "id": "g68",
     "date": "2026-12-08",
     "start": "15:00",
     "end": "15:40",
@@ -628,7 +626,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f69",
+    "id": "g69",
     "date": "2026-12-08",
     "start": "17:30",
     "end": "18:45",
@@ -637,25 +635,25 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f70",
+    "id": "g70",
     "date": "2026-12-08",
     "start": "19:30",
     "end": "20:10",
-    "task": "GOVT Test 5: take it (open book, Ch 12–15, window ends 12/10)",
-    "category": "GOVT",
-    "done": false
-  },
-  {
-    "id": "f71",
-    "date": "2026-12-08",
-    "start": "20:30",
-    "end": "21:10",
     "task": "Automata: one-page summary of constructions + proof templates",
     "category": "Automata",
     "done": false
   },
   {
-    "id": "f72",
+    "id": "g71",
+    "date": "2026-12-08",
+    "start": "20:30",
+    "end": "21:10",
+    "task": "Automata: Ch 8–9 recap",
+    "category": "Automata",
+    "done": false
+  },
+  {
+    "id": "g72",
     "date": "2026-12-08",
     "start": "21:30",
     "end": "22:00",
@@ -664,7 +662,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f73",
+    "id": "g73",
     "date": "2026-12-09",
     "start": "08:00",
     "end": "08:40",
@@ -673,7 +671,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f74",
+    "id": "g74",
     "date": "2026-12-09",
     "start": "10:00",
     "end": "10:40",
@@ -682,7 +680,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f75",
+    "id": "g75",
     "date": "2026-12-09",
     "start": "11:00",
     "end": "11:40",
@@ -691,7 +689,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f76",
+    "id": "g76",
     "date": "2026-12-09",
     "start": "12:00",
     "end": "12:40",
@@ -700,7 +698,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f77",
+    "id": "g77",
     "date": "2026-12-09",
     "start": "14:00",
     "end": "14:40",
@@ -709,7 +707,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f78",
+    "id": "g78",
     "date": "2026-12-09",
     "start": "16:00",
     "end": "17:15",
@@ -718,7 +716,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f79",
+    "id": "g79",
     "date": "2026-12-09",
     "start": "17:30",
     "end": "18:45",
@@ -727,16 +725,16 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f80",
+    "id": "g80",
     "date": "2026-12-09",
     "start": "20:00",
     "end": "20:30",
-    "task": "Make sure HW 5, OS P3, OS HW 6 + SE P3 all show as submitted",
+    "task": "Make sure OS P3, OS HW 6 + SE P3 all show as submitted",
     "category": "Admin",
     "done": false
   },
   {
-    "id": "f81",
+    "id": "g81",
     "date": "2026-12-10",
     "start": "09:00",
     "end": "09:40",
@@ -745,7 +743,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f82",
+    "id": "g82",
     "date": "2026-12-10",
     "start": "10:00",
     "end": "10:40",
@@ -754,25 +752,25 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f83",
+    "id": "g83",
     "date": "2026-12-10",
     "start": "11:00",
     "end": "11:40",
-    "task": "OBHR course project: final deliverables",
-    "category": "OBHR",
+    "task": "GOVT Test 5: set up your notes for Ch 12–15 (open book)",
+    "category": "GOVT",
     "done": false
   },
   {
-    "id": "f84",
+    "id": "g84",
     "date": "2026-12-10",
     "start": "12:00",
     "end": "12:40",
-    "task": "OBHR course project: finish + submit early (+15 extra points)",
-    "category": "OBHR",
+    "task": "GOVT Test 5: take it (window closes today) ✅",
+    "category": "GOVT",
     "done": false
   },
   {
-    "id": "f85",
+    "id": "g85",
     "date": "2026-12-10",
     "start": "14:00",
     "end": "14:40",
@@ -781,7 +779,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f86",
+    "id": "g86",
     "date": "2026-12-10",
     "start": "15:00",
     "end": "15:40",
@@ -790,7 +788,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f87",
+    "id": "g87",
     "date": "2026-12-10",
     "start": "16:00",
     "end": "16:40",
@@ -799,7 +797,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f88",
+    "id": "g88",
     "date": "2026-12-10",
     "start": "19:00",
     "end": "19:40",
@@ -808,7 +806,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f89",
+    "id": "g89",
     "date": "2026-12-11",
     "start": "09:00",
     "end": "09:40",
@@ -817,7 +815,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f90",
+    "id": "g90",
     "date": "2026-12-11",
     "start": "10:00",
     "end": "10:40",
@@ -826,7 +824,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f91",
+    "id": "g91",
     "date": "2026-12-11",
     "start": "11:00",
     "end": "11:40",
@@ -835,7 +833,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f92",
+    "id": "g92",
     "date": "2026-12-11",
     "start": "12:00",
     "end": "12:40",
@@ -844,7 +842,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f93",
+    "id": "g93",
     "date": "2026-12-11",
     "start": "14:00",
     "end": "14:40",
@@ -853,7 +851,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f94",
+    "id": "g94",
     "date": "2026-12-11",
     "start": "15:00",
     "end": "15:40",
@@ -862,7 +860,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f95",
+    "id": "g95",
     "date": "2026-12-12",
     "start": "10:00",
     "end": "10:40",
@@ -871,7 +869,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f96",
+    "id": "g96",
     "date": "2026-12-12",
     "start": "11:00",
     "end": "11:40",
@@ -880,7 +878,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f97",
+    "id": "g97",
     "date": "2026-12-12",
     "start": "13:00",
     "end": "13:40",
@@ -889,7 +887,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f98",
+    "id": "g98",
     "date": "2026-12-12",
     "start": "14:00",
     "end": "14:40",
@@ -898,7 +896,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f99",
+    "id": "g99",
     "date": "2026-12-13",
     "start": "10:00",
     "end": "10:40",
@@ -907,7 +905,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f100",
+    "id": "g100",
     "date": "2026-12-13",
     "start": "11:00",
     "end": "11:40",
@@ -916,7 +914,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f101",
+    "id": "g101",
     "date": "2026-12-13",
     "start": "13:00",
     "end": "13:40",
@@ -925,7 +923,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f102",
+    "id": "g102",
     "date": "2026-12-13",
     "start": "22:00",
     "end": "22:15",
@@ -934,7 +932,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f103",
+    "id": "g103",
     "date": "2026-12-14",
     "start": "10:00",
     "end": "10:40",
@@ -943,7 +941,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f104",
+    "id": "g104",
     "date": "2026-12-14",
     "start": "11:00",
     "end": "11:40",
@@ -952,7 +950,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f105",
+    "id": "g105",
     "date": "2026-12-14",
     "start": "14:00",
     "end": "14:40",
@@ -961,7 +959,7 @@ export const SEED_SESSIONS: Session[] = [
     "done": false
   },
   {
-    "id": "f106",
+    "id": "g106",
     "date": "2026-12-14",
     "start": "17:45",
     "end": "19:00",
@@ -1012,7 +1010,7 @@ export const SEED_DEADLINES: Deadline[] = [
     "id": "d7",
     "title": "OBHR Exam 3",
     "date": "2026-12-08",
-    "note": "5:40 PM, closed book, Ch 15/16/18"
+    "note": "5:40 PM, closed book. Study guide pass Sun + Mon"
   },
   {
     "id": "d8",
@@ -1023,8 +1021,8 @@ export const SEED_DEADLINES: Deadline[] = [
   {
     "id": "d9",
     "title": "Automata HW 5",
-    "date": "2026-12-09",
-    "note": "Plan: submit Mon 12/7"
+    "date": "2026-12-02",
+    "note": "Submit by noon Wed, before class"
   },
   {
     "id": "d10",
@@ -1042,13 +1040,13 @@ export const SEED_DEADLINES: Deadline[] = [
     "id": "d12",
     "title": "GOVT Test 5",
     "date": "2026-12-10",
-    "note": "Open book Ch 12–15, window opens 12/7"
+    "note": "Open book Ch 12–15. Plan: take it Thu 12/10"
   },
   {
     "id": "d13",
     "title": "OBHR Course Project",
     "date": "2026-12-11",
-    "note": "Submit early for +15"
+    "note": "Plan: submit Sat 12/5 for the +15"
   },
   {
     "id": "d14",
