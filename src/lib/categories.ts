@@ -7,6 +7,7 @@ export const CATEGORY_STYLES: Record<string, { pill: string; dot: string; bar: s
   SE: { pill: 'bg-blue-500/15 text-blue-200 ring-blue-400/30', dot: 'bg-blue-400', bar: 'from-blue-500 to-sky-300' },
   OBHR: { pill: 'bg-teal-500/15 text-teal-200 ring-teal-400/30', dot: 'bg-teal-400', bar: 'from-teal-500 to-emerald-300' },
   OS: { pill: 'bg-rose-500/15 text-rose-200 ring-rose-400/30', dot: 'bg-rose-400', bar: 'from-rose-500 to-pink-300' },
+  GOVT: { pill: 'bg-indigo-500/15 text-indigo-200 ring-indigo-400/30', dot: 'bg-indigo-400', bar: 'from-indigo-500 to-blue-300' },
   'Grad apps': { pill: 'bg-emerald-500/15 text-emerald-200 ring-emerald-400/30', dot: 'bg-emerald-400', bar: 'from-emerald-500 to-lime-300' },
   Project: { pill: 'bg-sky-500/15 text-sky-200 ring-sky-400/30', dot: 'bg-sky-400', bar: 'from-sky-500 to-cyan-300' },
   ACM: { pill: 'bg-amber-500/15 text-amber-200 ring-amber-400/30', dot: 'bg-amber-400', bar: 'from-amber-500 to-yellow-300' },

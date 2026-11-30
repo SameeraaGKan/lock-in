@@ -49,4 +49,9 @@ describe('seed plan', () => {
   it('keeps E2 on Dec 9', () => {
     expect(SEED_DEADLINES.find((d) => d.title.startsWith('Automata E2'))?.date).toBe('2026-12-09')
   })
+  it('never double-books a slot', () => {
+    const sorted = sortSessions(SEED_SESSIONS)
+    for (let i = 1; i < sorted.length; i++)
+      if (sorted[i].date === sorted[i - 1].date) expect(toMinutes(sorted[i].start)).toBeGreaterThanOrEqual(toMinutes(sorted[i - 1].end))
+  })
 })

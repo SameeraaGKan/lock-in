@@ -37,8 +37,8 @@ function StatTile({ icon, label, value, sub, accent }: { icon: React.ReactNode; 
 }
 
 export default function App() {
-  const [sessions, setSessions] = usePersistentState<Session[]>('sessions', SEED_SESSIONS)
-  const [deadlines] = usePersistentState('deadlines', SEED_DEADLINES)
+  const [sessions, setSessions] = usePersistentState<Session[]>('sessions-finals', SEED_SESSIONS)
+  const [deadlines] = usePersistentState('deadlines-finals', SEED_DEADLINES)
   const [settings, setSettings] = usePersistentState<Settings>('settings', { focusMin: 40, breakMin: 20, sound: true })
   const [focusLog, setFocusLog] = usePersistentState<Record<string, { minutes: number; blocks: number }>>('focus-log', {})
   // your name stays in this browser only; it never ships with the site
