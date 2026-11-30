@@ -6,7 +6,7 @@ A glassmorphism focus timer and schedule tracker for staying on top of a packed 
 
 ## What it does
 
-- **Focus timer:** a 40-minute focus / 20-minute break cycle by default, adjustable. Start a block from any task with ▶. The timer flips to break on its own, plays a chime, sends a browser notification, and shows the countdown in the tab title.
+- **Focus timer:** a 50-minute focus / 10-minute break cycle by default, adjustable. Start a block from any task with ▶. The timer flips to break on its own, plays a chime, sends a browser notification, and shows the countdown in the tab title.
 - **Schedule:** a day-by-day view of every session with check-offs, category colors and video links. The session happening right now is tagged **Now**, and anything past due shows its time in amber. Add or delete sessions on any day.
 - **Progress:** focus time and finished blocks today, today's check-offs, week completion %, and per-day progress bars.
 - **Deadlines:** countdown chips that go amber at 10 days and red at 3.
